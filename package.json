@@ -1,0 +1,39 @@
+{
+  "name": "better-git",
+  "displayName": "Better Git",
+  "description": "A VS Code extension scaffold using Bun.",
+  "version": "0.0.1",
+  "publisher": "nosferatu",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:betterGit.hello"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "betterGit.hello",
+        "title": "Better Git: Hello"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts",
+    "test": "echo \"No tests yet\""
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.31",
+    "@types/vscode": "^1.108.1",
+    "eslint": "^8.57.1",
+    "typescript": "^5.9.3"
+  },
+  "packageManager": "bun@1.3.5"
+}
