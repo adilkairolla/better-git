@@ -12,14 +12,53 @@
     "Other"
   ],
   "activationEvents": [
-    "onCommand:betterGit.hello"
+    "onCommand:betterGit.hello",
+    "onCommand:betterGit.openPanel",
+    "onView:betterGit.activityView",
+    "onView:betterGit.panelView"
   ],
   "main": "./out/extension.js",
   "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "betterGitActivity",
+          "title": "Better Git",
+          "icon": "resources/better-git.svg"
+        }
+      ],
+      "panel": [
+        {
+          "id": "betterGitPanel",
+          "title": "Better Git",
+          "icon": "resources/better-git.svg"
+        }
+      ]
+    },
+    "views": {
+      "betterGitActivity": [
+        {
+          "id": "betterGit.activityView",
+          "name": "Better Git",
+          "type": "webview"
+        }
+      ],
+      "betterGitPanel": [
+        {
+          "id": "betterGit.panelView",
+          "name": "Hello World",
+          "type": "webview"
+        }
+      ]
+    },
     "commands": [
       {
         "command": "betterGit.hello",
         "title": "Better Git: Hello"
+      },
+      {
+        "command": "betterGit.openPanel",
+        "title": "Better Git: Open Panel"
       }
     ]
   },
